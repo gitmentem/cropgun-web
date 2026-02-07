@@ -1,0 +1,56 @@
+{
+    "comingSoon": {
+        "badge": "Coming Soon",
+        "title": {
+            "p1": "The Future of",
+            "p2": "Agricultural",
+            "p3": "Operation Management"
+        },
+        "description": "Crop Gun brings advanced operations support, financial tracking assistance and team management to a single scheduling platform.",
+        "cta": "Notify Me",
+        "waitlist": "Join the waitlist for early access."
+    },
+    "features": {
+        "title": "Centralised support for your operations",
+        "description": "Replace existing processes with one unified scheduling platform providing autonomy and speed",
+        "weatherAnalysis": {
+            "title": "Weather Analysis",
+            "description": "Crop Gun continuously analyses weather forecasts for suitable windows to conduct operations."
+        },
+        "smartScheduling": {
+            "title": "Smart Scheduling",
+            "description": "Crop Gun's scheduling assistant provides automated planning assistance, allowing the user to focus on what matters."
+        },
+        "financialTracking": {
+            "title": "Financial Tracking Assist",
+            "description": "Crop Gun provides basic revenue/ cost forecasting assistance for operations."
+        },
+        "suitabilityMonitoring": {
+            "title": "Suitability Monitoring",
+            "description": "Crop Gun's opportunity driven logic ensures suitable operation windows are not missed."
+        },
+        "reporting": {
+            "title": "Reports (Coming Soon)",
+            "description": "Automatically receive post-operation reports when operations are marked complete."
+        }
+    },
+    "footer": {
+        "tagline": "Don't think. Do.",
+        "platform": "Platform",
+        "company": "Company",
+        "connect": "Connect",
+        "copyright": "© {{year}} Crop Gun. All rights reserved.",
+        "links": {
+            "features": "Features",
+            "integrations": "Integrations",
+            "pricing": "Pricing",
+            "enterprise": "Enterprise",
+            "about": "About Us",
+            "careers": "Careers",
+            "contact": "Contact",
+            "press": "Press",
+            "privacy": "Privacy Policy",
+            "terms": "Terms of Service"
+        }
+    }
+}
