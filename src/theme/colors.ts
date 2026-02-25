@@ -19,6 +19,7 @@ export const colors = {
     },
     surface: {
         DEFAULT: '#FFFFFF',
-        variant: '#F5F7FA',
+        variant: '#F8FAFC',
+        muted: '#F1F5F9',
     }
 } as const;

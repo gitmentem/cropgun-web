@@ -29,35 +29,35 @@ const PricingCard = ({
     buttonText = "Get Started",
     buttonVariant = "secondary"
 }: PricingCardProps) => (
-    <div className={`relative flex flex-col p-8 rounded-3xl ${highlight ? 'bg-gradient-to-b from-brand-blue to-black border-brand-accent/50 text-white shadow-xl ring-1 ring-brand-accent/50 transform scale-105 z-10' : 'bg-zinc-900 text-white border border-gray-800 shadow-lg'} transition-all duration-300`}>
+    <div className={`relative flex flex-col p-8 rounded-3xl h-full ${highlight ? 'bg-white border-brand-blue ring-1 ring-brand-blue shadow-2xl transform lg:scale-105 z-10' : 'bg-white text-brand-blue border border-gray-200 shadow-lg'} transition-all duration-300`}>
         {highlight && (
-            <div className="absolute top-0 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-brand-accent text-navy-deep text-xs font-bold px-4 py-1.5 rounded-full uppercase tracking-wide shadow-lg shadow-brand-accent/20">
+            <div className="absolute top-0 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-brand-accent text-brand-blue text-xs font-bold px-4 py-1.5 rounded-full uppercase tracking-wide shadow-lg shadow-brand-accent/20">
                 Most Popular
             </div>
         )}
 
         <div className="mb-8">
-            <h3 className={`text-xl font-bold mb-2 ${highlight ? 'text-white' : 'text-white'} `}>{title}</h3>
-            {subtitle && <p className={`text-sm ${highlight ? 'text-gray-200' : 'text-gray-400'} `}>{subtitle}</p>}
+            <h3 className={`text-xl font-bold mb-2 ${highlight ? 'text-brand-blue' : 'text-brand-blue'} `}>{title}</h3>
+            {subtitle && <p className={`text-sm ${highlight ? 'text-gray-500' : 'text-gray-500'} `}>{subtitle}</p>}
         </div>
 
         <div className="mb-8">
             <div className="flex items-baseline">
-                <span className="text-4xl font-extrabold tracking-tight text-white">{price}</span>
-                {period && <span className={`ml-2 text-sm ${highlight ? 'text-gray-200' : 'text-gray-400'} `}>{period}</span>}
+                <span className="text-4xl font-extrabold tracking-tight text-brand-blue">{price}</span>
+                {period && <span className={`ml-2 text-sm ${highlight ? 'text-gray-500' : 'text-gray-500'} `}>{period}</span>}
             </div>
-            {description && <p className={`mt-4 text-sm leading-relaxed ${highlight ? 'text-gray-100' : 'text-gray-400'} `}>{description}</p>}
+            {description && <p className={`mt-4 text-sm leading-relaxed ${highlight ? 'text-gray-600' : 'text-gray-600'} `}>{description}</p>}
         </div>
 
         <div className="flex-1 mb-8">
             <div className="space-y-6">
                 <div>
-                    <h4 className={`text-xs font-bold uppercase tracking-wider mb-4 ${highlight ? 'text-brand-accent' : 'text-white'} `}>Includes</h4>
+                    <h4 className={`text-xs font-bold uppercase tracking-wider mb-4 ${highlight ? 'text-brand-blue' : 'text-brand-blue'} `}>Includes</h4>
                     <ul className="space-y-4">
                         {features.map((feature, idx) => (
                             <li key={idx} className="flex items-start">
                                 <FaCheck className={`flex-shrink-0 w-4 h-4 mt-1 ${highlight ? 'text-brand-accent' : 'text-brand-accent'} `} />
-                                <span className={`ml-3 text-sm ${highlight ? 'text-gray-100' : 'text-gray-200'} `}>{feature}</span>
+                                <span className={`ml-3 text-sm ${highlight ? 'text-gray-700' : 'text-gray-700'} `}>{feature}</span>
                             </li>
                         ))}
                     </ul>
@@ -70,7 +70,7 @@ const PricingCard = ({
                             {limits.map((limit, idx) => (
                                 <li key={idx} className="flex items-start opacity-75">
                                     <FaInfoCircle className={`flex-shrink-0 w-4 h-4 mt-1 ${highlight ? 'text-gray-400' : 'text-gray-400'} `} />
-                                    <span className={`ml-3 text-sm ${highlight ? 'text-gray-300' : 'text-gray-300'} `}>{limit}</span>
+                                    <span className={`ml-3 text-sm ${highlight ? 'text-gray-600' : 'text-gray-600'} `}>{limit}</span>
                                 </li>
                             ))}
                         </ul>
@@ -78,14 +78,14 @@ const PricingCard = ({
                 )}
 
                 {addOns && addOns.length > 0 && (
-                    <div className={`p-4 rounded-xl ${highlight ? 'bg-zinc-900/50 border border-white/10' : 'bg-black border border-gray-800'} `}>
-                        <h4 className={`text-xs font-bold uppercase tracking-wider mb-3 ${highlight ? 'text-brand-accent' : 'text-brand-accent'} `}>Available Add-Ons</h4>
+                    <div className={`p-4 rounded-xl ${highlight ? 'bg-brand-blue/5 border border-brand-blue/10' : 'bg-gray-50 border border-gray-100'} `}>
+                        <h4 className={`text-xs font-bold uppercase tracking-wider mb-3 ${highlight ? 'text-brand-blue' : 'text-brand-blue'} `}>Available Add-Ons</h4>
                         <ul className="space-y-3">
                             {addOns.map((addon, idx) => (
                                 <li key={idx} className="text-sm">
-                                    <div className={`font-semibold ${highlight ? 'text-white' : 'text-white'} `}>{addon.name}</div>
-                                    <div className={`text-xs ${highlight ? 'text-gray-300' : 'text-gray-300'} `}>{addon.price}</div>
-                                    <p className={`text-xs mt-1 ${highlight ? 'text-gray-400' : 'text-gray-400'} `}>{addon.desc}</p>
+                                    <div className={`font-semibold ${highlight ? 'text-brand-blue' : 'text-brand-blue'} `}>{addon.name}</div>
+                                    <div className={`text-xs ${highlight ? 'text-gray-600' : 'text-gray-600'} `}>{addon.price}</div>
+                                    <p className={`text-xs mt-1 ${highlight ? 'text-gray-500' : 'text-gray-500'} `}>{addon.desc}</p>
                                 </li>
                             ))}
                         </ul>
@@ -103,23 +103,21 @@ const PricingCard = ({
 export const Pricing = () => {
     return (
         <>
-            <section className="py-24 bg-black relative overflow-hidden" id="pricing">
-                {/* Background Details */}
+            <section className="py-24 bg-gray-50 relative overflow-hidden" id="pricing">
                 <div className="absolute top-0 left-0 w-full h-full overflow-hidden pointer-events-none">
-                    <div className="absolute top-0 right-0 w-1/3 h-1/3 bg-brand-blue/10 blur-3xl rounded-full transform translate-x-1/2 -translate-y-1/2"></div>
+                    <div className="absolute top-0 right-0 w-1/3 h-1/3 bg-brand-blue/5 blur-3xl rounded-full transform translate-x-1/2 -translate-y-1/2"></div>
                     <div className="absolute bottom-0 left-0 w-1/4 h-1/4 bg-brand-accent/5 blur-3xl rounded-full transform -translate-x-1/2 translate-y-1/2"></div>
                 </div>
 
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
                     <div className="text-center max-w-3xl mx-auto mb-16">
-                        <h2 className="text-3xl font-bold text-white mb-4">Simple, Transparent Pricing</h2>
-                        <p className="text-gray-400 text-lg">
+                        <h2 className="text-3xl font-bold text-brand-blue mb-4">Simple, Transparent Pricing</h2>
+                        <p className="text-gray-600 text-lg">
                             Choose the plan that fits your operation. All plans include core scheduling features.
                         </p>
                     </div>
 
-                    <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
-                        {/* Tier 3 - Free Trial */}
+                    <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-5xl mx-auto">
                         <PricingCard
                             title="Free Trial"
                             subtitle="Full Features, Limited Data"
@@ -130,74 +128,42 @@ export const Pricing = () => {
                                 "Full access to scheduling & polling",
                                 "Live BOM & solar weather data",
                                 "Cashflow forecasting enabled",
-                                "1 Administrator user",
-                                "Up to 2 Operators"
+                                "1 Administrator user"
                             ]}
                             limits={[
                                 "Max 10 jobs total",
-                                "No exports or integrations",
-                                "Read-only after 14 days"
+                                "Max 2 operators",
+                                "Trial length: 14 days",
+                                "No exports or integrations"
                             ]}
                             buttonText="Start Free Trial"
-                            buttonVariant="outline-white"
+                            buttonVariant="outline"
                         />
 
-                        {/* Tier 1 - Administrator */}
                         <PricingCard
                             highlight={true}
-                            title="Administrator"
-                            subtitle="Full Access & Control"
-                            price="$365"
-                            period="AUD + GST / user / year"
-                            description="For owners, chief pilots, and operations managers requiring command of the entire system."
+                            title="Administrator / Owner"
+                            subtitle="Full Access / Scheduling & Control"
+                            price="$365.00"
+                            period="AUD + GST per user / year"
+                            description="Intended for Business Owners, Operators, Chief Pilots, and Operations Managers."
                             features={[
                                 "Unlimited jobs & scheduling rules",
                                 "Full system control & user management",
                                 "Client notifications & attachments",
-                                "Financial tracking & forecasting",
-                                "Outlook / Calendar integration",
-                                "Reports & compliance logs"
+                                "Cashflow forecasting & job value tracking",
+                                "API & Calendar integrations",
+                                "Export reports & compliance logs"
                             ]}
                             addOns={[
                                 {
-                                    name: "Operator / Contractor Seat",
-                                    price: "$182.50 AUD + GST / year",
-                                    desc: "View & execution access for pilots and crew. Mobile app access included."
+                                    name: "Operator / Contractor (Add-On)",
+                                    price: "$182.50 AUD + GST per user / year",
+                                    desc: "Limited Access / View & Execution Only. For contract pilots and crew members."
                                 }
                             ]}
                             buttonText="Get Started"
                             buttonVariant="secondary"
-                        />
-
-                        {/* Tier 2 - Enterprise */}
-                        <PricingCard
-                            title="Enterprise"
-                            subtitle="Fleet & Organisation Account"
-                            price="$2,495"
-                            period="AUD + GST / year"
-                            description="Complete package for larger organisations needing fleet-wide management and data isolation."
-                            features={[
-                                "Includes 1 Administrator",
-                                "Includes up to 10 Operators",
-                                "Fleet-level scheduling views",
-                                "Organisation-wide data isolation",
-                                "Centralized billing & management",
-                                "Priority support"
-                            ]}
-                            addOns={[
-                                {
-                                    name: "Additional Operator",
-                                    price: "$182.50 AUD / user / year",
-                                    desc: "Scale your fleet as needed."
-                                },
-                                {
-                                    name: "Additional Administrator",
-                                    price: "$365.00 AUD / user / year",
-                                    desc: "Add more management seats."
-                                }
-                            ]}
-                            buttonText="Contact Sales"
-                            buttonVariant="outline-white"
                         />
                     </div>
                 </div>
@@ -211,7 +177,6 @@ export const Pricing = () => {
                     </div>
 
                     <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
-                        {/* Administrator Role */}
                         <div className="relative group p-8 bg-white rounded-3xl border border-gray-200 shadow-sm hover:shadow-2xl hover:shadow-brand-blue/10 hover:border-brand-blue/50 hover:-translate-y-2 transition-all duration-500 overflow-hidden">
                             <div className="absolute top-0 right-0 p-6 opacity-5 group-hover:opacity-10 transition-opacity duration-500 transform group-hover:scale-110 group-hover:rotate-12">
                                 <span className="text-8xl text-brand-blue font-black select-none">A</span>
@@ -248,7 +213,6 @@ export const Pricing = () => {
                             </div>
                         </div>
 
-                        {/* Operator Role */}
                         <div className="relative group p-8 bg-white rounded-3xl border border-gray-200 shadow-sm hover:shadow-2xl hover:shadow-brand-accent/10 hover:border-brand-accent/50 hover:-translate-y-2 transition-all duration-500 overflow-hidden">
                             <div className="absolute top-0 right-0 p-6 opacity-5 group-hover:opacity-10 transition-opacity duration-500 transform group-hover:scale-110 group-hover:rotate-12">
                                 <span className="text-8xl text-brand-accent font-black select-none">O</span>
